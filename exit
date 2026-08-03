@@ -1,0 +1,29 @@
+[33mcommit 7263fe59fab997111afdc37cc41f0fd920fbcf27[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;31morigin/master[m[33m)[m
+Author: Slany34 <sound2549sound@gmail.com>
+Date:   Fri Jul 17 15:07:00 2026 +0700
+
+    Add 'Notify'in quasar.comf.js
+
+[33mcommit ab8bbe4484ed8325e6db444436a3df3029657c49[m[33m ([m[1;31morigin/main[m[33m)[m
+Author: Slany34 <sound2549sound@gmail.com>
+Date:   Fri Jul 17 14:05:51 2026 +0700
+
+    Update file:IndexPage.vue in Scipt
+
+[33mcommit c57cc0e09673f8f58c7c3ec483040e026a100301[m
+Author: Slany34 <sound2549sound@gmail.com>
+Date:   Fri Jul 17 14:04:18 2026 +0700
+
+    Edited flie:IndexPage.vue by replace code in Template
+
+[33mcommit f415c1483bc43860ec12dbb0b974ab7d4d192806[m
+Author: Slany34 <sound2549sound@gmail.com>
+Date:   Fri Jul 10 14:55:24 2026 +0700
+
+    Edited index.vue with alt -1-hello world
+
+[33mcommit 1a0576ec8267d1827ee71ee99316a50d906b8285[m
+Author: Slany34 <sound2549sound@gmail.com>
+Date:   Fri Jul 10 14:39:29 2026 +0700
+
+    First project with quasar and git
